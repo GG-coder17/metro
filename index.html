@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./CSS/styles.css" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <title>Metro de Medellín</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="header__container">
+          <button class="header__toggle">
+            <span class="header__toggle--line"></span>
+            <span class="header__toggle--line"></span>
+            <span class="header__toggle--line"></span>
+          </button>
+
+          <a href="/" class="header__logo">
+            <span class="header__logo--icon">🚇</span>
+            <span class="header__logo--metro">METRO</span>
+            <span class="header__logo--city">MEDELLÍN</span>
+          </a>
+
+          <nav class="header__nav">
+            <ul class="header__lines">
+              <li class="header__line">
+                <span class="header__line--dot"></span>
+                <span class="header__line--name">Linea A</span>
+              </li>
+              <li class="header__line">
+                <span class="header__line--dot"></span>
+                <span class="header__line--name">Linea B</span>
+              </li>
+              <li class="header__line">
+                <span class="header__line--dot"></span>
+                <span class="header__line--name">Linea C</span>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header__action">
+            <button>
+              <span class="header__action--notification">🔔</span>
+              <span class="header__action--badget">6</span>
+            </button>
+
+            <div class="header__user">
+              <div class="header__user--info">
+                <div class="header__user--name">Mariana Gomez</div>
+                <div class="header__user--role">Usuario plationo</div>
+              </div>
+              <div class="header__avatar">MG</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <aside class="sidebar">Menu</aside>
+
+      <main class="main">Contenido principal</main>
+    </div>
+
+    <script>
+      const toggle = document.querySelector(".header__toggle");
+      const navBar = document.querySelector(".header__nav");
+
+      toggle.addEventListener("click", () => {
+        const isOpen = navBar.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", isOpen);
+        console.log("isOpen", isOpen);
+      });
+    </script>
+  </body>
+</html>
