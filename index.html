@@ -11,6 +11,12 @@
     <div class="container">
       <header class="header">
         <div class="header__container">
+          <button class="header__toggle">
+            <span class="header__toggle--line"></span>
+            <span class="header__toggle--line"></span>
+            <span class="header__toggle--line"></span>
+          </button>
+
           <a href="/" class="header__logo">
             <span class="header__logo--icon">🚇</span>
             <span class="header__logo--metro">METRO</span>
@@ -39,17 +45,32 @@
               <span class="header__action--notification">🔔</span>
               <span class="header__action--badget">6</span>
             </button>
-          </div>
 
-          <div class="header__user">
-            <div>
-              <div class="header__user--name">Mariana Gomez</div>
-              <div class="header__user--role">Usuario plationo</div>
+            <div class="header__user">
+              <div class="header__user--info">
+                <div class="header__user--name">Mariana Gomez</div>
+                <div class="header__user--role">Usuario plationo</div>
+              </div>
+              <div class="header__avatar">MG</div>
             </div>
-            <div class="header__avatar">MG</div>
           </div>
         </div>
       </header>
+
+      <aside class="sidebar">Menu</aside>
+
+      <main class="main">Contenido principal</main>
     </div>
+
+    <script>
+      const toggle = document.querySelector(".header__toggle");
+      const navBar = document.querySelector(".header__nav");
+
+      toggle.addEventListener("click", () => {
+        const isOpen = navBar.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", isOpen);
+        console.log("isOpen", isOpen);
+      });
+    </script>
   </body>
 </html>
